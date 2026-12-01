@@ -1239,7 +1239,7 @@
       "title": "Principal/Senior Software Engineer (CIEM)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-software-engineer-ciem/47263/102236193728",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "cc18952e302b": {
@@ -1401,7 +1401,7 @@
       "title": "Principal Software Engineer, Device Security & Containers (NGFW) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/principal-software-engineer-device-security-and-containers-ngfw-netsec/47263/102508099568",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "cb67436e677c": {
@@ -1410,7 +1410,7 @@
       "title": "Sr. Staff Software Engineer, Device Firmware & Platform (NGFW) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-device-firmware-and-platform-ngfw-netsec/47263/102508099552",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "80dc300412ed": {
@@ -1946,11 +1946,11 @@
     },
     "c02e48c40856": {
       "first_seen_at": "2026-11-27T01:30:30.964420+00:00",
-      "last_seen_at": "2026-11-27T01:30:30.964420+00:00",
+      "last_seen_at": "2026-12-01T01:09:40.323862+00:00",
       "title": "Principal Software Engineer in Test (Cloud Security Services)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-in-test-cloud-security-services/47263/100093057600",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "cac626415598": {
@@ -1986,7 +1986,7 @@
       "title": "Senior / Principal Software Engineer, Secrets Hub Team",
       "url": "https://jobs.paloaltonetworks.com/en/job/sofia/senior-principal-software-engineer-secrets-hub-team/47263/101398226208",
       "location": "Sofia, Bulgaria",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "c3cd642f7366": {
@@ -2013,7 +2013,7 @@
       "title": "Principal Software Engineer C/C++ Linux Platform (Global Protect)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-c-c-linux-platform-global-protect/47263/101633315968",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0504439519ab": {
@@ -2022,7 +2022,7 @@
       "title": "Principal Software Engineer C/C++ Linux Platform (Global Protect)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-c-c-linux-platform-global-protect/47263/101633315968",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "42e4c62bd50a": {
@@ -2040,6 +2040,15 @@
       "title": "Principal/Senior Software Engineer (CIEM)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-software-engineer-ciem/47263/102236193728",
       "location": "Tel Aviv, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "2467c993226a": {
+      "first_seen_at": "2026-12-01T01:09:40.323862+00:00",
+      "last_seen_at": "2026-12-01T01:09:40.323862+00:00",
+      "title": "Senior IT Software Engineer (Fedramp)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-it-software-engineer-fedramp/47263/101671426688",
+      "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true
     }

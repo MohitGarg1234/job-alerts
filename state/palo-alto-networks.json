@@ -1748,11 +1748,11 @@
     },
     "63972567cd80": {
       "first_seen_at": "2026-11-18T15:17:27.880132+00:00",
-      "last_seen_at": "2026-11-22T14:06:52.709624+00:00",
+      "last_seen_at": "2026-12-03T06:20:05.906461+00:00",
       "title": "Senior Database DevOps Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-database-devops-engineer/47263/103467541440",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "e218682dc13c": {
@@ -2050,6 +2050,15 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-it-software-engineer-fedramp/47263/101671426688",
       "location": "Santa Clara, California, United States of America",
       "active": false,
+      "excluded": true
+    },
+    "488a9afe9f77": {
+      "first_seen_at": "2026-12-03T06:20:05.906461+00:00",
+      "last_seen_at": "2026-12-03T06:20:05.906461+00:00",
+      "title": "Senior Manager, Software Engineering (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-manager-software-engineering-cortex/47263/104099478608",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
       "excluded": true
     }
   }

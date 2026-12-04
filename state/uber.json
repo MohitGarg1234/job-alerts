@@ -69,7 +69,7 @@
       "title": "Sr Software Engineer - Engineer",
       "url": "https://jobs.uber.com/en/jobs/305444/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0aea82e61402": {
@@ -204,7 +204,7 @@
       "title": "Software Engineer II - Backend",
       "url": "https://jobs.uber.com/en/jobs/302438/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "24b66a06cd24": {
@@ -312,7 +312,7 @@
       "title": "Software Engineer II, Data Infrastructure - AV Labs",
       "url": "https://jobs.uber.com/en/jobs/305858/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "251799dd3086": {
@@ -650,11 +650,11 @@
     },
     "1ae95461a1d6": {
       "first_seen_at": "2026-11-26T16:28:06.306828+00:00",
-      "last_seen_at": "2026-11-27T01:30:30.964420+00:00",
+      "last_seen_at": "2026-12-04T20:21:31.072255+00:00",
       "title": "Software Development Engineer in Test (SDET) Lead",
       "url": "https://jobs.uber.com/en/jobs/305053/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "846ac0eabf51": {
@@ -699,7 +699,7 @@
       "title": "Sr Software Engineer - Computer Vision",
       "url": "https://jobs.uber.com/en/jobs/305659/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

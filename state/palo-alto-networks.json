@@ -2067,7 +2067,7 @@
       "title": "Senior Staff Software Engineer \u2013 Go and PKI for Next-Gen CA (Private PKI & Identity)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-go-and-pki-for-next-gen-ca-private-pki-and-identity/47263/104157175536",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "a025e199d001": {
@@ -2076,7 +2076,7 @@
       "title": "Senior Digital Strategic Operations Manager",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-digital-strategic-operations-manager/47263/104149404304",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "6a6b5cee5a8f": {
@@ -2085,7 +2085,7 @@
       "title": "Senior Staff Software Engineer \u2013 Go and PKI for Next-Gen CA (Private PKI & Identity)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-go-and-pki-for-next-gen-ca-private-pki-and-identity/47263/104157175536",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

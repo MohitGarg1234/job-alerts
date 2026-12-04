@@ -191,7 +191,7 @@
     },
     "15eae17510df": {
       "first_seen_at": "2026-12-04T07:33:05.856658+00:00",
-      "last_seen_at": "2026-12-04T07:33:05.856658+00:00",
+      "last_seen_at": "2026-12-04T20:21:31.072255+00:00",
       "title": "Member of Technical staff 3[4-6 years]-Software Development [C++/Python, Storage]",
       "url": "https://careers.nutanix.com/en/jobs/33163/member-of-technical-staff-3-4-6-years-software-development-cpluspluspython-storage/",
       "location": "Bangalore, India",
@@ -200,10 +200,19 @@
     },
     "738883851066": {
       "first_seen_at": "2026-12-04T07:33:05.856658+00:00",
-      "last_seen_at": "2026-12-04T07:33:05.856658+00:00",
+      "last_seen_at": "2026-12-04T20:21:31.072255+00:00",
       "title": "Medior Software Engineer on Hybrid Cloud DataStore",
       "url": "https://careers.nutanix.com/en/jobs/33155/medior-software-engineer-on-hybrid-cloud-datastore/",
       "location": "Belgrade, Serbia",
+      "active": true,
+      "excluded": true
+    },
+    "b6b5829cb33e": {
+      "first_seen_at": "2026-12-04T20:21:31.072255+00:00",
+      "last_seen_at": "2026-12-04T20:21:31.072255+00:00",
+      "title": "Software Engineer - NKP",
+      "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-nkp/",
+      "location": "Vancouver, Canada",
       "active": true,
       "excluded": true
     }

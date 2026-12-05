@@ -65,11 +65,11 @@
     },
     "07966762a73d": {
       "first_seen_at": "2026-09-10T03:16:06.558441+00:00",
-      "last_seen_at": "2026-12-04T07:33:05.856658+00:00",
+      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
       "title": "Sr Software Engineer - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/305444/",
+      "url": "https://jobs.uber.com/en/jobs/302684/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "0aea82e61402": {
@@ -245,11 +245,11 @@
     },
     "28a80c6a9507": {
       "first_seen_at": "2026-09-25T11:15:07.354504+00:00",
-      "last_seen_at": "2026-11-04T04:58:50.241954+00:00",
+      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
       "title": "Staff Software Engineer - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/303640/",
+      "url": "https://jobs.uber.com/en/jobs/305035/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "670fe7972eee": {
@@ -263,11 +263,11 @@
     },
     "aabdbd0f0abb": {
       "first_seen_at": "2026-09-30T22:01:32.555216+00:00",
-      "last_seen_at": "2026-11-25T01:56:34.305527+00:00",
+      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
       "title": "Sr Software Engineer",
-      "url": "https://jobs.uber.com/en/jobs/304859/",
+      "url": "https://jobs.uber.com/en/jobs/305036/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "b28ea42dfb05": {
@@ -654,7 +654,7 @@
       "title": "Software Development Engineer in Test (SDET) Lead",
       "url": "https://jobs.uber.com/en/jobs/305053/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "846ac0eabf51": {
@@ -701,6 +701,15 @@
       "location": "",
       "active": false,
       "excluded": true
+    },
+    "d6422bc58d0b": {
+      "first_seen_at": "2026-12-05T06:12:36.786509+00:00",
+      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
+      "title": "Application Engineer, AV & Collaboration Platforms",
+      "url": "https://jobs.uber.com/en/jobs/157820/",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }

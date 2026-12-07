@@ -2,7 +2,7 @@
   "jobs": {
     "c6a9c8b8-ae0f-447c-a44b-eb95d09de3a9": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-12-06T23:57:33.221980+00:00",
+      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
       "title": "Senior Product Engineer - AI Agents (Healthcare)",
       "url": "https://jobs.lever.co/100ms/c6a9c8b8-ae0f-447c-a44b-eb95d09de3a9",
       "location": "Bengaluru",
@@ -11,12 +11,21 @@
     },
     "2548ba0b-7690-4c7d-aad7-86bd1501fefd": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-12-06T23:57:33.221980+00:00",
+      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
       "title": "Software Engineer Architect \u2013 AI Agents (Healthcare)",
       "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
       "location": "Bengaluru",
       "active": true,
       "excluded": true
+    },
+    "72671e86-fb7a-4b6a-9100-0c0d44b70a0c": {
+      "first_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "title": "Product Engineer \u2013 Live Video(100ms.live)",
+      "url": "https://jobs.lever.co/100ms/72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+      "location": "Bengaluru",
+      "active": true,
+      "excluded": false
     }
   }
 }

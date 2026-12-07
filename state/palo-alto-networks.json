@@ -551,7 +551,7 @@
     },
     "333e476cad04": {
       "first_seen_at": "2026-09-23T16:11:38.534634+00:00",
-      "last_seen_at": "2026-12-06T23:57:33.221980+00:00",
+      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
       "title": "Senior/ Principal Frontend Engineer (Cortex Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-frontend-engineer-cortex-platform/47263/96857783376",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2094,7 +2094,7 @@
       "title": "Principal Consultant, DFIR, Reactive Services (Unit 42)",
       "url": "https://jobs.paloaltonetworks.com/en/job/sao-paulo/principal-consultant-dfir-reactive-services-unit-42/47263/104189024896",
       "location": "Sao Paulo, S\u00e3o Paulo, Brazil",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "257aefe261be": {
@@ -2108,7 +2108,7 @@
     },
     "6c9c97e40a6c": {
       "first_seen_at": "2026-12-06T15:28:02.458669+00:00",
-      "last_seen_at": "2026-12-06T23:57:33.221980+00:00",
+      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petach Tikva, Israel",
@@ -2121,7 +2121,7 @@
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petah Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "6984dbaa1a08": {

@@ -992,11 +992,11 @@
     },
     "193007a70fd1": {
       "first_seen_at": "2026-10-15T16:22:55.088168+00:00",
-      "last_seen_at": "2026-10-15T16:22:55.088168+00:00",
+      "last_seen_at": "2026-12-08T17:42:48.679120+00:00",
       "title": "Senior Staff Software Automation Engineer (SDET) \u2013 Identity Authentication",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-automation-engineer-sdet-identity-authentication/47263/101070730368",
       "location": "Petach Tikva, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "533772592b94": {
@@ -1752,7 +1752,7 @@
       "title": "Senior Database DevOps Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-database-devops-engineer/47263/103467541440",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "e218682dc13c": {
@@ -2139,6 +2139,24 @@
       "title": "Principal Software Engineer (Full Stack- Prisma Browser)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-full-stack-prisma-browser/47263/104308167872",
       "location": "Santa Clara, California, United States of America",
+      "active": false,
+      "excluded": true
+    },
+    "0366ecdd9953": {
+      "first_seen_at": "2026-12-08T17:42:48.679120+00:00",
+      "last_seen_at": "2026-12-08T17:42:48.679120+00:00",
+      "title": "Senior Staff Full Stack Engineer (CORA AI - Agentic Platform)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-full-stack-engineer-cora-ai-agentic-platform/47263/104342085920",
+      "location": "Petach Tikva, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "6d7edd0b3f64": {
+      "first_seen_at": "2026-12-08T17:42:48.679120+00:00",
+      "last_seen_at": "2026-12-08T17:42:48.679120+00:00",
+      "title": "Principal/Senior Principal Software Engineer- Cortex Detection team",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-principal-software-engineer-cortex-detection-team/47263/104332547680",
+      "location": "Tel Aviv-Yafo, Israel",
       "active": true,
       "excluded": true
     }

@@ -195,12 +195,12 @@
       "title": "Member of Technical staff 3[4-6 years]-Software Development [C++/Python, Storage]",
       "url": "https://careers.nutanix.com/en/jobs/33163/member-of-technical-staff-3-4-6-years-software-development-cpluspluspython-storage/",
       "location": "Bangalore, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "738883851066": {
       "first_seen_at": "2026-12-04T07:33:05.856658+00:00",
-      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
       "title": "Medior Software Engineer on Hybrid Cloud DataStore",
       "url": "https://careers.nutanix.com/en/jobs/33155/medior-software-engineer-on-hybrid-cloud-datastore/",
       "location": "Belgrade, Serbia",
@@ -218,7 +218,7 @@
     },
     "f24bd3a40355": {
       "first_seen_at": "2026-12-05T06:12:36.786509+00:00",
-      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
       "title": "Software Engineer 2 - AI MLOps - Kubernetes Platform",
       "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-2-ai-mlops-kubernetes-platform/",
       "location": "Vancouver, Canada",

@@ -11,7 +11,7 @@
     },
     "f9b441662623": {
       "first_seen_at": "2026-12-03T06:20:05.906461+00:00",
-      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
       "title": "Principal Software Engineer- Observability",
       "url": "https://careers.hubspot.com/en/jobs/8098253/principal-software-engineer-observability/",
       "location": "",
@@ -29,9 +29,18 @@
     },
     "2df5a96dffeb": {
       "first_seen_at": "2026-12-04T07:33:05.856658+00:00",
-      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
       "title": "Principal Software Engineer",
       "url": "https://careers.hubspot.com/en/jobs/8112940/principal-software-engineer/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "f13552ab07bc": {
+      "first_seen_at": "2026-12-08T01:20:37.958303+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
+      "title": "Principal Software Engineer, Breeze",
+      "url": "https://careers.hubspot.com/en/jobs/8175197/principal-software-engineer-breeze/",
       "location": "",
       "active": true,
       "excluded": true

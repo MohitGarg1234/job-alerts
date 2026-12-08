@@ -555,7 +555,7 @@
       "title": "Senior/ Principal Frontend Engineer (Cortex Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-frontend-engineer-cortex-platform/47263/96857783376",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "dcc619e673a9": {
@@ -1748,11 +1748,11 @@
     },
     "63972567cd80": {
       "first_seen_at": "2026-11-18T15:17:27.880132+00:00",
-      "last_seen_at": "2026-12-03T06:20:05.906461+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
       "title": "Senior Database DevOps Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-database-devops-engineer/47263/103467541440",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "e218682dc13c": {
@@ -2112,7 +2112,7 @@
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7b3e6dad888e": {
@@ -2131,6 +2131,15 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-frontend-engineer-cortex-platform/47263/96857783376",
       "location": "Tel Aviv, Israel",
       "active": false,
+      "excluded": true
+    },
+    "775700909bf9": {
+      "first_seen_at": "2026-12-08T01:20:37.958303+00:00",
+      "last_seen_at": "2026-12-08T01:20:37.958303+00:00",
+      "title": "Principal Software Engineer (Full Stack- Prisma Browser)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-full-stack-prisma-browser/47263/104308167872",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
       "excluded": true
     }
   }

@@ -2,7 +2,7 @@
   "jobs": {
     "eb1a4eec1de2": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-09T03:16:44.088109+00:00",
+      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
       "title": "Senior Software Engineer \u2013 Full-Stack",
       "url": "https://wingify.keka.com/careers/jobdetails/140838",
       "location": "",
@@ -15,7 +15,7 @@
       "title": "Senior Software Engineer - Client Services",
       "url": "https://wingify.keka.com/careers/jobdetails/123803",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "b242fdec8861": {
@@ -65,7 +65,7 @@
     },
     "19fccf82b3c9": {
       "first_seen_at": "2026-11-23T17:30:41.363049+00:00",
-      "last_seen_at": "2026-12-09T03:16:44.088109+00:00",
+      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
       "title": "Digital Marketing & SEO Intern",
       "url": "https://wingify.keka.com/careers/jobdetails/147843",
       "location": "",

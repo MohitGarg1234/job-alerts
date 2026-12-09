@@ -2,16 +2,16 @@
   "jobs": {
     "4a071f71405f": {
       "first_seen_at": "2026-12-03T06:20:05.906461+00:00",
-      "last_seen_at": "2026-12-06T15:28:02.458669+00:00",
+      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
       "title": "Principal Software Engineer- Data Infrastructure (SQL)",
-      "url": "https://careers.hubspot.com/en/jobs/8312339/principal-software-engineer-data-infrastructure-sql/",
+      "url": "https://careers.hubspot.com/en/jobs/8439050/principal-software-engineer-data-infrastructure-sql/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "f9b441662623": {
       "first_seen_at": "2026-12-03T06:20:05.906461+00:00",
-      "last_seen_at": "2026-12-09T03:16:44.088109+00:00",
+      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
       "title": "Principal Software Engineer- Observability",
       "url": "https://careers.hubspot.com/en/jobs/8098253/principal-software-engineer-observability/",
       "location": "",
@@ -33,16 +33,16 @@
       "title": "Principal Software Engineer",
       "url": "https://careers.hubspot.com/en/jobs/8112940/principal-software-engineer/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "f13552ab07bc": {
       "first_seen_at": "2026-12-08T01:20:37.958303+00:00",
-      "last_seen_at": "2026-12-08T17:42:48.679120+00:00",
+      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
       "title": "Principal Software Engineer, Breeze",
       "url": "https://careers.hubspot.com/en/jobs/8175197/principal-software-engineer-breeze/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     }
   }

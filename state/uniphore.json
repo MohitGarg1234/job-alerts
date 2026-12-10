@@ -2,7 +2,7 @@
   "jobs": {
     "/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1": {
       "first_seen_at": "2026-09-03T16:34:23.333282+00:00",
-      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
+      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
       "title": "Senior Staff Software Engineer (SDET)",
       "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
       "location": "2 Locations",
@@ -11,7 +11,7 @@
     },
     "/job/USA---CA---Palo-Alto/Director--Digital-Experience---Discoverability_JR101142": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-12-09T20:00:54.093644+00:00",
+      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
       "title": "Director, Digital Experience & Discoverability",
       "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/USA---CA---Palo-Alto/Director--Digital-Experience---Discoverability_JR101142",
       "location": "USA - CA - Palo Alto",
@@ -20,11 +20,11 @@
     },
     "/job/India---Bangalore/VP--Product-Engineering_JR101126": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-09-15T03:34:47.116365+00:00",
+      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
       "title": "VP, Product Engineering",
       "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/VP--Product-Engineering_JR101126",
       "location": "2 Locations",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "/job/USA---CA---Palo-Alto/Sr-Software-Engineer_JR101222": {
@@ -42,7 +42,7 @@
       "title": "Full Stack AI Engineer (Internship)",
       "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1",
       "location": "India - Bangalore",
-      "active": true,
+      "active": false,
       "excluded": false
     }
   }

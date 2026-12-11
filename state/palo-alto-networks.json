@@ -915,7 +915,7 @@
       "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/104383381232",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "805407cd7316": {
@@ -2193,7 +2193,7 @@
       "title": "Sr Staff IT Software Engineer - AI & Full Stack",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-it-software-engineer-ai-and-full-stack/47263/104418120544",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "334751712ab1": {
@@ -2202,7 +2202,7 @@
       "title": "Sr Principal Software Engineer- Data Pipelines (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-principal-software-engineer-data-pipelines-cortex/47263/103381104592",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7dcdf67a8156": {
@@ -2211,7 +2211,7 @@
       "title": "Principal Consultant, DFIR, Reactive Services (Unit 42)",
       "url": "https://jobs.paloaltonetworks.com/en/job/toronto/principal-consultant-dfir-reactive-services-unit-42/47263/96174882496",
       "location": "Toronto, Ontario, Canada",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "aec24a49161c": {
@@ -2219,6 +2219,15 @@
       "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
       "title": "Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/staff-software-engineer-quantum-safe-security/47263/104404989840",
+      "location": "Santa Clara, California, United States of America",
+      "active": false,
+      "excluded": true
+    },
+    "cc2c4db8997a": {
+      "first_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "title": "Principal Database DevOps Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-database-devops-engineer/47263/103467541440",
       "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true

@@ -2,7 +2,7 @@
   "jobs": {
     "9dd52d81e79c": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/10386857",
       "location": "",
@@ -20,7 +20,7 @@
     },
     "2df5a96dffeb": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Principal Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/10583518",
       "location": "",
@@ -83,7 +83,7 @@
     },
     "1b79308b2c6a": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Software Engineer I",
       "url": "https://atoz.amazon/en-us/jobs/job/10608848",
       "location": "",
@@ -137,11 +137,11 @@
     },
     "923c4c67edd1": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-10-17T03:09:01.325782+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Software Engineer, DynamoDB Performance",
-      "url": "https://www.amazon.jobs/en/jobs/10518433/software-engineer-dynamodb-performance",
+      "url": "https://atoz.amazon/en-us/jobs/job/10626282",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "9fbeae874a0c": {
@@ -542,7 +542,7 @@
     },
     "5a2b0f63e801": {
       "first_seen_at": "2026-12-04T07:33:05.856658+00:00",
-      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Sr. Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/10617966",
       "location": "",
@@ -555,7 +555,7 @@
       "title": "Robotics Software Engineer, Velocity",
       "url": "https://atoz.amazon/en-us/jobs/job/10620583",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

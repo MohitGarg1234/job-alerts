@@ -56,11 +56,11 @@
     },
     "e66b2ada0506": {
       "first_seen_at": "2026-09-10T03:16:06.558441+00:00",
-      "last_seen_at": "2026-11-10T01:13:02.747497+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Software Engineer II - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/304685/",
+      "url": "https://jobs.uber.com/en/jobs/303177/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "07966762a73d": {
@@ -263,11 +263,11 @@
     },
     "aabdbd0f0abb": {
       "first_seen_at": "2026-09-30T22:01:32.555216+00:00",
-      "last_seen_at": "2026-12-07T07:08:04.193195+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Sr Software Engineer",
-      "url": "https://jobs.uber.com/en/jobs/305036/",
+      "url": "https://jobs.uber.com/en/jobs/305943/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "b28ea42dfb05": {
@@ -752,6 +752,15 @@
       "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
       "title": "Software Engineer II - Data Engineer",
       "url": "https://jobs.uber.com/en/jobs/305800/",
+      "location": "",
+      "active": false,
+      "excluded": true
+    },
+    "4f0e436f6672": {
+      "first_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "title": "Staff Software Engineer - Merchant Leads Engagement",
+      "url": "https://jobs.uber.com/en/jobs/305926/",
       "location": "",
       "active": true,
       "excluded": true

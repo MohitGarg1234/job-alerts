@@ -2,11 +2,11 @@
   "jobs": {
     "a44a69df98c0": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Senior Software Engineer",
       "url": "https://careers.mastercard.com/us/en/job/R-211833/Senior-Software-Engineer",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "4fb3fd8ce186": {
@@ -15,16 +15,16 @@
       "title": "Lead Software Engineer",
       "url": "https://careers.mastercard.com/us/en/job/R-289580/Lead-Software-Engineer",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "e3c3fbb8414b": {
       "first_seen_at": "2026-09-13T13:26:45.188305+00:00",
-      "last_seen_at": "2026-12-05T06:12:36.786509+00:00",
+      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
       "title": "Software Engineer II",
       "url": "https://careers.mastercard.com/us/en/job/R-211834/Software-Engineer-II",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "2a6d1e6bad14": {
@@ -42,7 +42,7 @@
       "title": "Lead Software Engineer (Java)",
       "url": "https://careers.mastercard.com/us/en/job/R-289611/Lead-Software-Engineer-Java",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "1457d2a593d7": {

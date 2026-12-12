@@ -218,7 +218,7 @@
     },
     "f24bd3a40355": {
       "first_seen_at": "2026-12-05T06:12:36.786509+00:00",
-      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
       "title": "Software Engineer 2 - AI MLOps - Kubernetes Platform",
       "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-2-ai-mlops-kubernetes-platform/",
       "location": "Vancouver, Canada",
@@ -227,7 +227,7 @@
     },
     "ad83245941a3": {
       "first_seen_at": "2026-12-08T17:42:48.679120+00:00",
-      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
       "title": "Software Engineer (Nutanix Database Service/4-7 years of experience)",
       "url": "https://careers.nutanix.com/en/jobs/33179/software-engineer-nutanix-database-service4-7-years-of-experience/",
       "location": "Belgrade, Serbia",
@@ -236,10 +236,19 @@
     },
     "08f6ef6e5ffd": {
       "first_seen_at": "2026-12-11T08:55:24.694856+00:00",
-      "last_seen_at": "2026-12-11T08:55:24.694856+00:00",
+      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
       "title": "Forward Deployed Engineer, Nutanix Database Service (SQL Server)",
       "url": "https://careers.nutanix.com/en/jobs/33200/forward-deployed-engineer-nutanix-database-service-sql-server/",
       "location": "United States",
+      "active": true,
+      "excluded": true
+    },
+    "6680c0406131": {
+      "first_seen_at": "2026-12-12T05:11:13.125518+00:00",
+      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
+      "title": "Sales Lead - Nutanix Database Service",
+      "url": "https://careers.nutanix.com/en/jobs/33226/sales-lead-nutanix-database-service/",
+      "location": "London, United Kingdom",
       "active": true,
       "excluded": true
     }

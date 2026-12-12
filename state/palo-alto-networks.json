@@ -758,11 +758,11 @@
     },
     "bbc749e98d67": {
       "first_seen_at": "2026-10-04T16:30:05.230703+00:00",
-      "last_seen_at": "2026-10-05T04:15:44.464074+00:00",
+      "last_seen_at": "2026-12-12T21:37:44.664198+00:00",
       "title": "Principal Software Engineer (Secure Agentic AI)",
-      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/96270267472",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petach Tikva, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "a7a858244b69": {
@@ -2234,7 +2234,7 @@
     },
     "4841a200837b": {
       "first_seen_at": "2026-12-12T05:11:13.125518+00:00",
-      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
+      "last_seen_at": "2026-12-12T21:37:44.664198+00:00",
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States of America",
@@ -2243,7 +2243,7 @@
     },
     "2f21cc72ef2c": {
       "first_seen_at": "2026-12-12T05:11:13.125518+00:00",
-      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
+      "last_seen_at": "2026-12-12T21:37:44.664198+00:00",
       "title": "Principal Software Engineer (CM & Infra)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-cm-and-infra/47263/104489390992",
       "location": "Santa Clara, California, United States of America",
@@ -2252,7 +2252,7 @@
     },
     "ab70c3118494": {
       "first_seen_at": "2026-12-12T05:11:13.125518+00:00",
-      "last_seen_at": "2026-12-12T05:11:13.125518+00:00",
+      "last_seen_at": "2026-12-12T21:37:44.664198+00:00",
       "title": "Senior Staff Software Engineer (Configuration Management)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-configuration-management/47263/104489390960",
       "location": "Santa Clara, California, United States of America",
@@ -2265,6 +2265,15 @@
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States",
+      "active": false,
+      "excluded": true
+    },
+    "0edd0561167f": {
+      "first_seen_at": "2026-12-12T21:37:44.664198+00:00",
+      "last_seen_at": "2026-12-12T21:37:44.664198+00:00",
+      "title": "Principal Software Engineer (Secure Agentic AI)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
+      "location": "Petah Tikva, Israel",
       "active": true,
       "excluded": true
     }

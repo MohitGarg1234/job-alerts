@@ -218,11 +218,11 @@
     },
     "8438588603fd": {
       "first_seen_at": "2026-09-14T17:46:31.257487+00:00",
-      "last_seen_at": "2026-12-09T03:16:44.088109+00:00",
+      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
       "title": "Sr Manager, Software Engineering - Logging (Chronosphere)",
       "url": "https://jobs.paloaltonetworks.com/en/job/new-york/sr-manager-software-engineering-logging-chronosphere/47263/99799498928",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "50ba8a5804d2": {
@@ -758,7 +758,7 @@
     },
     "bbc749e98d67": {
       "first_seen_at": "2026-10-04T16:30:05.230703+00:00",
-      "last_seen_at": "2026-12-13T11:50:35.162753+00:00",
+      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petach Tikva, Israel",
@@ -1847,11 +1847,11 @@
     },
     "c1fafbdaf7e6": {
       "first_seen_at": "2026-11-22T23:16:55.514861+00:00",
-      "last_seen_at": "2026-11-23T17:30:41.363049+00:00",
+      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
       "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-technical-product-engineer-cortex-agentic-endpoint-security/47263/103644394720",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "f5a25bda155d": {
@@ -2234,7 +2234,7 @@
     },
     "4841a200837b": {
       "first_seen_at": "2026-12-12T05:11:13.125518+00:00",
-      "last_seen_at": "2026-12-13T11:50:35.162753+00:00",
+      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States of America",
@@ -2247,7 +2247,7 @@
       "title": "Principal Software Engineer (CM & Infra)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-cm-and-infra/47263/104489390992",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ab70c3118494": {
@@ -2256,7 +2256,7 @@
       "title": "Senior Staff Software Engineer (Configuration Management)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-configuration-management/47263/104489390960",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "442f2f7c8839": {
@@ -2274,6 +2274,15 @@
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petah Tikva, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "657a643e8292": {
+      "first_seen_at": "2026-12-14T03:19:56.518703+00:00",
+      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
+      "title": "Senior Software Engineer -Issues & Cases (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
+      "location": "Tel Aviv-Yafo, Israel",
       "active": true,
       "excluded": true
     }

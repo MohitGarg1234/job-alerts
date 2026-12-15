@@ -222,7 +222,7 @@
       "title": "Sr Manager, Software Engineering - Logging (Chronosphere)",
       "url": "https://jobs.paloaltonetworks.com/en/job/new-york/sr-manager-software-engineering-logging-chronosphere/47263/99799498928",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "50ba8a5804d2": {
@@ -762,7 +762,7 @@
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "a7a858244b69": {
@@ -1851,7 +1851,7 @@
       "title": "Sr. Technical Product Engineer (Cortex Agentic Endpoint Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-technical-product-engineer-cortex-agentic-endpoint-security/47263/103644394720",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "f5a25bda155d": {
@@ -2238,7 +2238,7 @@
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2f21cc72ef2c": {
@@ -2283,6 +2283,24 @@
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv-Yafo, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "6493d1346f8a": {
+      "first_seen_at": "2026-12-15T00:39:04.065965+00:00",
+      "last_seen_at": "2026-12-15T00:39:04.065965+00:00",
+      "title": "Senior Staff Software Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/senior-staff-software-engineer/47263/96174868464",
+      "location": "Bangalore, Karn\u0101taka, India",
+      "active": true,
+      "excluded": true
+    },
+    "fc51a25792c0": {
+      "first_seen_at": "2026-12-15T00:39:04.065965+00:00",
+      "last_seen_at": "2026-12-15T00:39:04.065965+00:00",
+      "title": "Principal Software Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/principal-software-engineer/47263/96174867072",
+      "location": "Bangalore, Karn\u0101taka, India",
       "active": true,
       "excluded": true
     }

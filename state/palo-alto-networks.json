@@ -267,7 +267,7 @@
       "title": "Principal Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/san-jose/principal-software-engineer/47263/100674863184",
       "location": "San Jose, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "88b4b2d41d40": {
@@ -2310,7 +2310,7 @@
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "9e55fe3e8aa3": {
@@ -2319,7 +2319,7 @@
       "title": "Senior AI IT Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-ai-it-software-engineer/47263/101671426688",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

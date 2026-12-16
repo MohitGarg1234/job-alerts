@@ -263,11 +263,11 @@
     },
     "16e2834a9c10": {
       "first_seen_at": "2026-09-15T20:54:18.681766+00:00",
-      "last_seen_at": "2026-09-19T03:18:30.849811+00:00",
+      "last_seen_at": "2026-12-16T01:56:22.945030+00:00",
       "title": "Principal Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/san-jose/principal-software-engineer/47263/100674863184",
       "location": "San Jose, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "88b4b2d41d40": {
@@ -2292,7 +2292,7 @@
       "title": "Senior Staff Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/senior-staff-software-engineer/47263/96174868464",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "fc51a25792c0": {
@@ -2301,6 +2301,24 @@
       "title": "Principal Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/principal-software-engineer/47263/96174867072",
       "location": "Bangalore, Karn\u0101taka, India",
+      "active": false,
+      "excluded": true
+    },
+    "b5cbdadaec50": {
+      "first_seen_at": "2026-12-16T01:56:22.945030+00:00",
+      "last_seen_at": "2026-12-16T01:56:22.945030+00:00",
+      "title": "Sr Manager, Software Engineering (L7 Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "9e55fe3e8aa3": {
+      "first_seen_at": "2026-12-16T01:56:22.945030+00:00",
+      "last_seen_at": "2026-12-16T01:56:22.945030+00:00",
+      "title": "Senior AI IT Software Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-ai-it-software-engineer/47263/101671426688",
+      "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true
     }

@@ -447,7 +447,7 @@
       "title": "IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167370446",
       "location": "P\u00fachov, Tren\u010diansky kraj",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "744000167530489": {
@@ -456,7 +456,7 @@
       "title": "Cloud Engineer (Azure/AWS)",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167530489",
       "location": "San Luis Potos\u00ed, S.L.P.",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "744000167529704": {
@@ -465,6 +465,24 @@
       "title": "Cloud Consultant (Azure/AWS)",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167529704",
       "location": "San Luis Potos\u00ed, S.L.P.",
+      "active": false,
+      "excluded": true
+    },
+    "744000167749969": {
+      "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "title": "Digital Services Engineer",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167749969",
+      "location": "Mount Vernon, IL",
+      "active": true,
+      "excluded": true
+    },
+    "744000167714251": {
+      "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "title": "Data Engineer - R&D Digital Solutions",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167714251",
+      "location": "Lousado, Braga",
       "active": true,
       "excluded": true
     }

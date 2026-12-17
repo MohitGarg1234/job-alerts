@@ -2,11 +2,11 @@
   "jobs": {
     "4a071f71405f": {
       "first_seen_at": "2026-12-03T06:20:05.906461+00:00",
-      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
       "title": "Principal Software Engineer- Data Infrastructure (SQL)",
-      "url": "https://careers.hubspot.com/en/jobs/8312339/principal-software-engineer-data-infrastructure-sql/",
+      "url": "https://careers.hubspot.com/en/jobs/8439050/principal-software-engineer-data-infrastructure-sql/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "f9b441662623": {
@@ -15,7 +15,7 @@
       "title": "Principal Software Engineer- Observability",
       "url": "https://careers.hubspot.com/en/jobs/8438385/principal-software-engineer-observability/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "a13b69fa75bd": {
@@ -24,7 +24,7 @@
       "title": "Principal Software Engineer, Release Engineering",
       "url": "https://careers.hubspot.com/en/jobs/7988809/principal-software-engineer-release-engineering/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2df5a96dffeb": {
@@ -33,7 +33,7 @@
       "title": "Principal Software Engineer",
       "url": "https://careers.hubspot.com/en/jobs/8195046/principal-software-engineer/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "f13552ab07bc": {

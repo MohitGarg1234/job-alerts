@@ -915,7 +915,7 @@
       "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/99799498064",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "805407cd7316": {
@@ -1802,11 +1802,11 @@
     },
     "3f3b24daeaa0": {
       "first_seen_at": "2026-11-19T06:02:23.901247+00:00",
-      "last_seen_at": "2026-11-24T17:00:16.372534+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
       "title": "Senior Staff Software Development Engineer in Test (SDET)",
       "url": "https://jobs.paloaltonetworks.com/en/job/salt-lake-city/senior-staff-software-development-engineer-in-test-sdet/47263/103432956272",
       "location": "Salt Lake City, Utah, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "88b2326d579e": {
@@ -2328,6 +2328,24 @@
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
       "location": "Pune, Mah\u0101r\u0101shtra, India",
+      "active": false,
+      "excluded": true
+    },
+    "d1c75a195e53": {
+      "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "title": "Sr./Principal Software Product Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/san-francisco/sr-principal-software-product-engineer/47263/104737127072",
+      "location": "San Francisco, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "221653291d73": {
+      "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "title": "Sr Manager, Software Engineering (L7 Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
+      "location": "",
       "active": true,
       "excluded": true
     }

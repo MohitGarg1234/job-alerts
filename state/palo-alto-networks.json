@@ -726,7 +726,7 @@
       "title": "Senior Principal Software Engineer (Cortex Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-principal-software-engineer-cortex-platform/47263/101406361056",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "b3b6001c24c1": {
@@ -911,11 +911,11 @@
     },
     "69f125fd027c": {
       "first_seen_at": "2026-10-11T21:32:15.720026+00:00",
-      "last_seen_at": "2026-12-10T13:10:09.817951+00:00",
+      "last_seen_at": "2026-12-17T12:26:40.445207+00:00",
       "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
-      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/104383381232",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/99799498064",
       "location": "Petach Tikva, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "805407cd7316": {
@@ -1527,7 +1527,7 @@
       "title": "Principal Software Engineer (Cortex Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-cortex-platform/47263/99771556016",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "d2f67ed8f136": {
@@ -2320,6 +2320,15 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-ai-it-software-engineer/47263/101671426688",
       "location": "Santa Clara, California, United States of America",
       "active": false,
+      "excluded": true
+    },
+    "7ca4406ee385": {
+      "first_seen_at": "2026-12-17T12:26:40.445207+00:00",
+      "last_seen_at": "2026-12-17T12:26:40.445207+00:00",
+      "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
+      "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
+      "location": "Pune, Mah\u0101r\u0101shtra, India",
+      "active": true,
       "excluded": true
     }
   }

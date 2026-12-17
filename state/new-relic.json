@@ -101,7 +101,7 @@
     },
     "5368437008": {
       "first_seen_at": "2026-09-02T10:59:33.803203+00:00",
-      "last_seen_at": "2026-12-17T04:46:16.442683+00:00",
+      "last_seen_at": "2026-12-17T12:26:40.445207+00:00",
       "title": "Software Engineer Manager (Database Observability)",
       "url": "https://job-boards.greenhouse.io/newrelic/jobs/5368437008",
       "location": "Hyderabad, India",
@@ -191,7 +191,7 @@
     },
     "5431024008": {
       "first_seen_at": "2026-09-23T16:11:38.534634+00:00",
-      "last_seen_at": "2026-12-17T04:46:16.442683+00:00",
+      "last_seen_at": "2026-12-17T12:26:40.445207+00:00",
       "title": "Senior Software Engineer",
       "url": "https://job-boards.greenhouse.io/newrelic/jobs/5431024008",
       "location": "Barcelona, Spain",
@@ -322,6 +322,15 @@
       "url": "https://job-boards.greenhouse.io/newrelic/jobs/5465979008",
       "location": "Hyderabad, India",
       "active": false,
+      "excluded": true
+    },
+    "5506207008": {
+      "first_seen_at": "2026-12-17T12:26:40.445207+00:00",
+      "last_seen_at": "2026-12-17T12:26:40.445207+00:00",
+      "title": "Principal Software Engineer 1",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5506207008",
+      "location": "Hyderabad, India",
+      "active": true,
       "excluded": true
     }
   }

@@ -2355,7 +2355,7 @@
       "title": "Sr/Principal Software Product Engineer (Console)",
       "url": "https://jobs.paloaltonetworks.com/en/job/san-francisco/sr-principal-software-product-engineer-console/47263/104737127072",
       "location": "San Francisco, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "20a548c4a675": {
@@ -2373,6 +2373,15 @@
       "title": "Principal Software Engineer (App-ID Research and Engineering)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488",
       "location": "Santa Clara, California, United States of America",
+      "active": false,
+      "excluded": true
+    },
+    "9237ab027c34": {
+      "first_seen_at": "2026-12-18T21:38:02.898619+00:00",
+      "last_seen_at": "2026-12-18T21:38:02.898619+00:00",
+      "title": "Senior Software Engineer Secrets Hub",
+      "url": "https://jobs.paloaltonetworks.com/en/job/sofia/senior-software-engineer-secrets-hub/47263/104764986192",
+      "location": "Sofia, Bulgaria",
       "active": true,
       "excluded": true
     }

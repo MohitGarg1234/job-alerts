@@ -1806,7 +1806,7 @@
       "title": "Senior Staff Software Development Engineer in Test (SDET)",
       "url": "https://jobs.paloaltonetworks.com/en/job/salt-lake-city/senior-staff-software-development-engineer-in-test-sdet/47263/103432956272",
       "location": "Salt Lake City, Utah, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "88b2326d579e": {
@@ -2337,7 +2337,7 @@
       "title": "Sr./Principal Software Product Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/san-francisco/sr-principal-software-product-engineer/47263/104737127072",
       "location": "San Francisco, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "221653291d73": {
@@ -2346,6 +2346,24 @@
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "",
+      "active": false,
+      "excluded": true
+    },
+    "69e4c87f075a": {
+      "first_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "last_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "title": "Sr/Principal Software Product Engineer (Console)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/san-francisco/sr-principal-software-product-engineer-console/47263/104737127072",
+      "location": "San Francisco, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "20a548c4a675": {
+      "first_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "last_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "title": "Sr/Principal Software Product Engineer (Console)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/san-francisco/sr-principal-software-product-engineer-console/47263/104737127072",
+      "location": "San Francisco, California, United States",
       "active": true,
       "excluded": true
     }

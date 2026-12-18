@@ -456,7 +456,7 @@
       "title": "Cloud Engineer (Azure/AWS)",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167530489",
       "location": "San Luis Potos\u00ed, S.L.P.",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "744000167529704": {
@@ -470,7 +470,7 @@
     },
     "744000167749969": {
       "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
-      "last_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "last_seen_at": "2026-12-18T12:01:22.263894+00:00",
       "title": "Digital Services Engineer",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167749969",
       "location": "Mount Vernon, IL",
@@ -484,6 +484,24 @@
       "url": "https://jobs.smartrecruiters.com/Continental/744000167714251",
       "location": "Lousado, Braga",
       "active": false,
+      "excluded": true
+    },
+    "744000167868339": {
+      "first_seen_at": "2026-12-18T12:01:22.263894+00:00",
+      "last_seen_at": "2026-12-18T12:01:22.263894+00:00",
+      "title": "Backend Developer - Digital Solutions",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167868339",
+      "location": "Lousado, Braga",
+      "active": true,
+      "excluded": true
+    },
+    "744000167828758": {
+      "first_seen_at": "2026-12-18T12:01:22.263894+00:00",
+      "last_seen_at": "2026-12-18T12:01:22.263894+00:00",
+      "title": "Internship - Digital Solutions for Cross-Functional R&D-Projects - REF101511D",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167828758",
+      "location": "Hannover, NDS",
+      "active": true,
       "excluded": true
     }
   }

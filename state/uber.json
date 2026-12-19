@@ -74,11 +74,11 @@
     },
     "0aea82e61402": {
       "first_seen_at": "2026-09-10T20:28:32.069589+00:00",
-      "last_seen_at": "2026-10-15T20:58:18.479653+00:00",
+      "last_seen_at": "2026-12-19T03:58:45.119353+00:00",
       "title": "Staff Software Engineer",
-      "url": "https://jobs.uber.com/en/jobs/302952/",
+      "url": "https://jobs.uber.com/en/jobs/306831/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "66e12bdbdfd7": {
@@ -443,11 +443,11 @@
     },
     "e3c3fbb8414b": {
       "first_seen_at": "2026-10-21T03:27:58.946224+00:00",
-      "last_seen_at": "2026-12-18T04:03:04.679038+00:00",
+      "last_seen_at": "2026-12-19T03:58:45.119353+00:00",
       "title": "Software Engineer II",
-      "url": "https://jobs.uber.com/en/jobs/305740/",
+      "url": "https://jobs.uber.com/en/jobs/306828/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "1d85baeba5bd": {
@@ -809,6 +809,24 @@
       "location": "",
       "active": false,
       "excluded": false
+    },
+    "3ff95f881449": {
+      "first_seen_at": "2026-12-19T03:58:45.119353+00:00",
+      "last_seen_at": "2026-12-19T03:58:45.119353+00:00",
+      "title": "Software Engineering Intern (PhD)",
+      "url": "https://jobs.uber.com/en/jobs/306243/",
+      "location": "",
+      "active": true,
+      "excluded": false
+    },
+    "acaae2788275": {
+      "first_seen_at": "2026-12-19T03:58:45.119353+00:00",
+      "last_seen_at": "2026-12-19T03:58:45.119353+00:00",
+      "title": "Sr Software Engineer - Eats for Business",
+      "url": "https://jobs.uber.com/en/jobs/306827/",
+      "location": "",
+      "active": true,
+      "excluded": true
     }
   }
 }

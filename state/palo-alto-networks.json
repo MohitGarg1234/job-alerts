@@ -519,7 +519,7 @@
       "title": "Sr Staff IT Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-it-software-engineer/47263/104785420240",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "63b0f2754644": {
@@ -2342,11 +2342,11 @@
     },
     "221653291d73": {
       "first_seen_at": "2026-12-17T21:49:00.698122+00:00",
-      "last_seen_at": "2026-12-17T21:49:00.698122+00:00",
+      "last_seen_at": "2026-12-20T16:52:44.064390+00:00",
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "69e4c87f075a": {

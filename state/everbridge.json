@@ -62,6 +62,24 @@
       "location": "Bengaluru",
       "active": false,
       "excluded": false
+    },
+    "e410e98c-b05c-4d80-b0c5-5dfb39d04b29": {
+      "first_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "title": "Senior Full Stack Developer",
+      "url": "https://jobs.lever.co/everbridge/e410e98c-b05c-4d80-b0c5-5dfb39d04b29",
+      "location": "Bengaluru",
+      "active": true,
+      "excluded": false
+    },
+    "516bdab8-491c-4d9d-b435-9cc7c6f0ac49": {
+      "first_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "title": "Senior Software Engineer I \u2013 Backend & AI-Enabled",
+      "url": "https://jobs.lever.co/everbridge/516bdab8-491c-4d9d-b435-9cc7c6f0ac49",
+      "location": "Bengaluru",
+      "active": true,
+      "excluded": false
     }
   }
 }

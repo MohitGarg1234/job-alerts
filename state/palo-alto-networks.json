@@ -1181,11 +1181,11 @@
     },
     "ff6663d7a819": {
       "first_seen_at": "2026-10-20T16:24:27.608392+00:00",
-      "last_seen_at": "2026-10-20T16:24:27.608392+00:00",
+      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
       "title": "Sr. Staff Engineer Software, Full Stack - NetSec - Bangalore",
-      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-engineer-software-full-stack-netsec-bangalore/47263/100419673168",
+      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-engineer-software-full-stack-netsec-bangalore/47263/100419673184",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "13cf8589ecda": {
@@ -2328,7 +2328,7 @@
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
       "location": "Pune, Mah\u0101r\u0101shtra, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "d1c75a195e53": {
@@ -2387,7 +2387,7 @@
     },
     "e0982fa4310c": {
       "first_seen_at": "2026-12-22T00:05:29.929798+00:00",
-      "last_seen_at": "2026-12-22T00:05:29.929798+00:00",
+      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
       "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
       "location": "Bangalore, Karn\u0101taka, India",
@@ -2400,7 +2400,7 @@
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

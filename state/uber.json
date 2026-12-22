@@ -78,7 +78,7 @@
       "title": "Staff Software Engineer",
       "url": "https://jobs.uber.com/en/jobs/306964/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "66e12bdbdfd7": {
@@ -842,6 +842,15 @@
       "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
       "title": "Strategic Initiatives Lead - Digital Sales Center, EMEA",
       "url": "https://jobs.uber.com/en/jobs/305336/",
+      "location": "",
+      "active": false,
+      "excluded": true
+    },
+    "ffd37b506a37": {
+      "first_seen_at": "2026-12-22T22:45:55.822067+00:00",
+      "last_seen_at": "2026-12-22T22:45:55.822067+00:00",
+      "title": "Sr. Program Manager, Digital Sales Center",
+      "url": "https://jobs.uber.com/en/jobs/306119/",
       "location": "",
       "active": true,
       "excluded": true

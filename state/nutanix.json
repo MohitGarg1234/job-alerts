@@ -249,7 +249,7 @@
       "title": "Sales Lead - Nutanix Database Service",
       "url": "https://careers.nutanix.com/en/jobs/33226/sales-lead-nutanix-database-service/",
       "location": "London, United Kingdom",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "9342526b90d1": {
@@ -258,15 +258,24 @@
       "title": "Sales Lead - Nutanix Database Service",
       "url": "https://careers.nutanix.com/en/jobs/33226/sales-lead-nutanix-database-service/",
       "location": "Rome, Italy",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ec292ea8d008": {
       "first_seen_at": "2026-12-16T01:56:22.945030+00:00",
-      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "last_seen_at": "2026-12-22T22:45:55.822067+00:00",
       "title": "Senior Sales Specialist, Nutanix Database Service (NDB)",
       "url": "https://careers.nutanix.com/en/jobs/33245/senior-sales-specialist-nutanix-database-service-ndb/",
       "location": "Singapore",
+      "active": true,
+      "excluded": true
+    },
+    "5be1502cdb84": {
+      "first_seen_at": "2026-12-22T22:45:55.822067+00:00",
+      "last_seen_at": "2026-12-22T22:45:55.822067+00:00",
+      "title": "Senior Software Engineer (Nutanix Cloud Database Service)",
+      "url": "https://careers.nutanix.com/en/jobs/33250/senior-software-engineer-nutanix-cloud-database-service/",
+      "location": "Belgrade, Serbia",
       "active": true,
       "excluded": true
     }

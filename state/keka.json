@@ -60,7 +60,7 @@
       "title": "Principal Software Engineer",
       "url": "https://hr.keka.com/careers/jobdetails/112261",
       "location": "Bengaluru",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "14e59afd7892": {
@@ -114,7 +114,7 @@
       "title": "Senior Software Engineer",
       "url": "https://hr.keka.com/careers/jobdetails/137674",
       "location": "Bengaluru",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "5907b50cced4": {
@@ -132,7 +132,7 @@
       "title": "Senior SDET",
       "url": "https://hr.keka.com/careers/jobdetails/141318",
       "location": "Bengaluru",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "b750d41f029e": {
@@ -141,7 +141,7 @@
       "title": "Lead Software Engineer",
       "url": "https://hr.keka.com/careers/jobdetails/84857",
       "location": "Bengaluru",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

@@ -1095,7 +1095,7 @@
       "title": "Senior Software Engineer - Data Pipelines (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-data-pipelines-cortex/47263/102126513168",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "88d90c77645b": {
@@ -2387,11 +2387,11 @@
     },
     "e0982fa4310c": {
       "first_seen_at": "2026-12-22T00:05:29.929798+00:00",
-      "last_seen_at": "2026-12-22T13:32:09.828940+00:00",
+      "last_seen_at": "2026-12-23T13:10:07.788477+00:00",
       "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "315a992cc67a": {
@@ -2414,7 +2414,7 @@
     },
     "5c0d4344f77b": {
       "first_seen_at": "2026-12-23T04:54:22.185819+00:00",
-      "last_seen_at": "2026-12-23T04:54:22.185819+00:00",
+      "last_seen_at": "2026-12-23T13:10:07.788477+00:00",
       "title": "Sr Principal Software Engineer (Advanced Threat Prevention)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-advanced-threat-prevention/47263/104947235312",
       "location": "Santa Clara, California, United States of America",
@@ -2427,7 +2427,7 @@
       "title": "Sr Principal Software Engineer (Advanced Threat Prevention)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-advanced-threat-prevention/47263/104947235312",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

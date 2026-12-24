@@ -560,7 +560,7 @@
     },
     "dcc619e673a9": {
       "first_seen_at": "2026-09-23T21:08:13.752012+00:00",
-      "last_seen_at": "2026-12-23T22:37:13.202868+00:00",
+      "last_seen_at": "2026-12-24T04:59:16.243935+00:00",
       "title": "Senior / Principal Angular Frontend Engineer (Cortex Platform - AgentiX)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-angular-frontend-engineer-cortex-platform-agentix/47263/104974675344",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2162,7 +2162,7 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-23T22:37:13.202868+00:00",
+      "last_seen_at": "2026-12-24T04:59:16.243935+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
@@ -2436,7 +2436,7 @@
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

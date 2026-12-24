@@ -560,7 +560,7 @@
     },
     "dcc619e673a9": {
       "first_seen_at": "2026-09-23T21:08:13.752012+00:00",
-      "last_seen_at": "2026-12-24T13:17:37.613335+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
       "title": "Senior / Principal Angular Frontend Engineer (Cortex Platform - AgentiX)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-angular-frontend-engineer-cortex-platform-agentix/47263/104974675344",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2162,7 +2162,7 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-24T13:17:37.613335+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
@@ -2180,11 +2180,11 @@
     },
     "aab5e0d319a1": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-09T03:16:44.088109+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
       "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "5fb9392bf632": {
@@ -2396,11 +2396,11 @@
     },
     "315a992cc67a": {
       "first_seen_at": "2026-12-22T00:05:29.929798+00:00",
-      "last_seen_at": "2026-12-22T00:05:29.929798+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "527619660b00": {
@@ -2437,6 +2437,42 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States",
       "active": false,
+      "excluded": true
+    },
+    "e838cfcb51ea": {
+      "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "title": "Director, Software Engineering (Platform, NGFW) - NetSec",
+      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/director-software-engineering-platform-ngfw-netsec/47263/105016747536",
+      "location": "Bangalore, Karn\u0101taka, India",
+      "active": true,
+      "excluded": true
+    },
+    "ac6e1180b3fb": {
+      "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/104967007680",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "aaccdb51d0de": {
+      "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "title": "Director, Software Engineering (Platform, NGFW) - NetSec",
+      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/director-software-engineering-platform-ngfw-netsec/47263/105016747536",
+      "location": "Bengaluru, India",
+      "active": true,
+      "excluded": true
+    },
+    "fd32ee973707": {
+      "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "last_seen_at": "2026-12-24T22:30:41.775056+00:00",
+      "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
+      "location": "Santa Clara, California, United States",
+      "active": true,
       "excluded": true
     }
   }

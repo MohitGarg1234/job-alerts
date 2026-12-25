@@ -2162,7 +2162,7 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-25T13:06:56.119100+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
@@ -2180,7 +2180,7 @@
     },
     "aab5e0d319a1": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-25T13:06:56.119100+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States of America",
@@ -2346,7 +2346,7 @@
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "69e4c87f075a": {
@@ -2396,7 +2396,7 @@
     },
     "315a992cc67a": {
       "first_seen_at": "2026-12-22T00:05:29.929798+00:00",
-      "last_seen_at": "2026-12-25T13:06:56.119100+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2441,7 +2441,7 @@
     },
     "e838cfcb51ea": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-25T13:06:56.119100+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Director, Software Engineering (Platform, NGFW) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/director-software-engineering-platform-ngfw-netsec/47263/105016747536",
       "location": "Bangalore, Karn\u0101taka, India",
@@ -2450,7 +2450,7 @@
     },
     "ac6e1180b3fb": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-25T13:06:56.119100+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/104967007680",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2459,20 +2459,20 @@
     },
     "aaccdb51d0de": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-25T04:47:23.763135+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Director, Software Engineering (Platform, NGFW) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/director-software-engineering-platform-ngfw-netsec/47263/105016747536",
       "location": "Bengaluru, India",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "fd32ee973707": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-25T04:47:23.763135+00:00",
+      "last_seen_at": "2026-12-25T22:30:49.074106+00:00",
       "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States",
-      "active": false,
+      "active": true,
       "excluded": true
     }
   }

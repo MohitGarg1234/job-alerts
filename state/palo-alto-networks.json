@@ -2166,7 +2166,7 @@
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "11c101ad8adc": {
@@ -2180,7 +2180,7 @@
     },
     "aab5e0d319a1": {
       "first_seen_at": "2026-12-09T03:16:44.088109+00:00",
-      "last_seen_at": "2026-12-28T04:55:37.166223+00:00",
+      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
       "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States of America",
@@ -2396,7 +2396,7 @@
     },
     "315a992cc67a": {
       "first_seen_at": "2026-12-22T00:05:29.929798+00:00",
-      "last_seen_at": "2026-12-28T04:55:37.166223+00:00",
+      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2445,12 +2445,12 @@
       "title": "Director, Software Engineering (Platform, NGFW) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/director-software-engineering-platform-ngfw-netsec/47263/105016747536",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ac6e1180b3fb": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-28T04:55:37.166223+00:00",
+      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
       "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/104967007680",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2473,6 +2473,24 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States",
       "active": false,
+      "excluded": true
+    },
+    "92c1ae4f1c72": {
+      "first_seen_at": "2026-12-28T15:39:59.103000+00:00",
+      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
+      "title": "Senior Full-Stack Engineer (Prisma Browser)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-full-stack-engineer-prisma-browser/47263/105167060800",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "10096f08c79b": {
+      "first_seen_at": "2026-12-28T15:39:59.103000+00:00",
+      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
+      "title": "Senior Full-Stack Engineer (Prisma Browser)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-full-stack-engineer-prisma-browser/47263/105167060800",
+      "location": "Tel Aviv, Israel",
+      "active": true,
       "excluded": true
     }
   }

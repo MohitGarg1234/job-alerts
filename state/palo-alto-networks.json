@@ -2184,7 +2184,7 @@
       "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "5fb9392bf632": {
@@ -2279,11 +2279,11 @@
     },
     "657a643e8292": {
       "first_seen_at": "2026-12-14T03:19:56.518703+00:00",
-      "last_seen_at": "2026-12-14T03:19:56.518703+00:00",
+      "last_seen_at": "2026-12-29T14:36:56.456178+00:00",
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "6493d1346f8a": {
@@ -2400,7 +2400,7 @@
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "527619660b00": {
@@ -2454,7 +2454,7 @@
       "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/104967007680",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "aaccdb51d0de": {
@@ -2481,7 +2481,7 @@
       "title": "Senior Full-Stack Engineer (Prisma Browser)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-full-stack-engineer-prisma-browser/47263/105167060800",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "10096f08c79b": {
@@ -2490,6 +2490,24 @@
       "title": "Senior Full-Stack Engineer (Prisma Browser)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-full-stack-engineer-prisma-browser/47263/105167060800",
       "location": "Tel Aviv, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "6895e9180b76": {
+      "first_seen_at": "2026-12-29T14:36:56.456178+00:00",
+      "last_seen_at": "2026-12-29T14:36:56.456178+00:00",
+      "title": "Principal Software Engineer (SIA Cloud Infra - Idira)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
+      "location": "Petach Tikva, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "edee9c1fe0a6": {
+      "first_seen_at": "2026-12-29T14:36:56.456178+00:00",
+      "last_seen_at": "2026-12-29T14:36:56.456178+00:00",
+      "title": "AI Engineer \u2013 Digital Experience & Web Automation (Marketing Org)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/ai-engineer-digital-experience-and-web-automation-marketing-org/47263/102296478560",
+      "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true
     }

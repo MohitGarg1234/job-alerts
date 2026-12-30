@@ -227,11 +227,11 @@
     },
     "50ba8a5804d2": {
       "first_seen_at": "2026-09-14T21:32:36.652988+00:00",
-      "last_seen_at": "2026-11-03T00:34:20.315280+00:00",
+      "last_seen_at": "2026-12-30T23:37:06.537087+00:00",
       "title": "Senior Data Automation/Marketing Ops Lead (Digital Marketing)",
-      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-data-automation-marketing-ops-lead-digital-marketing/47263/102774303152",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-data-automation-marketing-ops-lead-digital-marketing/47263/105253403536",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "ee8991957f0f": {
@@ -996,7 +996,7 @@
       "title": "Senior Staff Software Automation Engineer (SDET) \u2013 Identity Authentication",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-automation-engineer-sdet-identity-authentication/47263/101070730368",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "533772592b94": {
@@ -2450,11 +2450,11 @@
     },
     "ac6e1180b3fb": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-28T15:39:59.103000+00:00",
+      "last_seen_at": "2026-12-30T23:37:06.537087+00:00",
       "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
-      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/104967007680",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/105246053760",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "aaccdb51d0de": {
@@ -2499,7 +2499,7 @@
       "title": "Principal Software Engineer (SIA Cloud Infra - Idira)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "edee9c1fe0a6": {
@@ -2513,10 +2513,19 @@
     },
     "baea27e1d560": {
       "first_seen_at": "2026-12-30T13:43:19.619821+00:00",
-      "last_seen_at": "2026-12-30T13:43:19.619821+00:00",
+      "last_seen_at": "2026-12-30T23:37:06.537087+00:00",
       "title": "Senior Software Engineer (Secure Cloud Access - Be\u2019er Sheva)",
       "url": "https://jobs.paloaltonetworks.com/en/job/southern-district/senior-software-engineer-secure-cloud-access-be-er-sheva/47263/105237366240",
       "location": "Be'er Sheva, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "96ad594b841e": {
+      "first_seen_at": "2026-12-30T23:37:06.537087+00:00",
+      "last_seen_at": "2026-12-30T23:37:06.537087+00:00",
+      "title": "Senior Data Automation/Marketing Ops Lead (Digital Marketing)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-data-automation-marketing-ops-lead-digital-marketing/47263/105253403536",
+      "location": "Santa Clara, California, United States",
       "active": true,
       "excluded": true
     }

@@ -17,6 +17,24 @@
       "location": "",
       "active": false,
       "excluded": false
+    },
+    "25ec1692b1de": {
+      "first_seen_at": "2026-12-31T23:11:23.266357+00:00",
+      "last_seen_at": "2026-12-31T23:11:23.266357+00:00",
+      "title": "Developer Associate for SAP HANA Cloud Database \u2014 AI-Based Data Integration",
+      "url": "https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/",
+      "location": "",
+      "active": true,
+      "excluded": false
+    },
+    "c91a89ab271f": {
+      "first_seen_at": "2026-12-31T23:11:23.266357+00:00",
+      "last_seen_at": "2026-12-31T23:11:23.266357+00:00",
+      "title": "SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)",
+      "url": "https://jobs.sap.com/en/jobs/744000169494429/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/",
+      "location": "",
+      "active": true,
+      "excluded": true
     }
   }
 }

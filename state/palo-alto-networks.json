@@ -227,7 +227,7 @@
     },
     "50ba8a5804d2": {
       "first_seen_at": "2026-09-14T21:32:36.652988+00:00",
-      "last_seen_at": "2026-12-31T05:08:45.527184+00:00",
+      "last_seen_at": "2026-12-31T13:56:33.970695+00:00",
       "title": "Senior Data Automation/Marketing Ops Lead (Digital Marketing)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-data-automation-marketing-ops-lead-digital-marketing/47263/105253403536",
       "location": "Santa Clara, California, United States of America",
@@ -2450,7 +2450,7 @@
     },
     "ac6e1180b3fb": {
       "first_seen_at": "2026-12-24T22:30:41.775056+00:00",
-      "last_seen_at": "2026-12-31T05:08:45.527184+00:00",
+      "last_seen_at": "2026-12-31T13:56:33.970695+00:00",
       "title": "Sr Staff Backend Software Engineer (Cortex Cloud)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-staff-backend-software-engineer-cortex-cloud/47263/105246053760",
       "location": "Tel Aviv-Yafo, Israel",
@@ -2517,7 +2517,7 @@
       "title": "Senior Software Engineer (Secure Cloud Access - Be\u2019er Sheva)",
       "url": "https://jobs.paloaltonetworks.com/en/job/southern-district/senior-software-engineer-secure-cloud-access-be-er-sheva/47263/105237366240",
       "location": "Be'er Sheva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "96ad594b841e": {
@@ -2527,6 +2527,24 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-data-automation-marketing-ops-lead-digital-marketing/47263/105253403536",
       "location": "Santa Clara, California, United States",
       "active": false,
+      "excluded": true
+    },
+    "fc42192a24ea": {
+      "first_seen_at": "2026-12-31T13:56:33.970695+00:00",
+      "last_seen_at": "2026-12-31T13:56:33.970695+00:00",
+      "title": "Senior/Principal Software Engineer \u2013 Endpoint Security, Cross Platform Agent (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-software-engineer-endpoint-security-cross-platform-agent-cortex/47263/105174686864",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "48597c90add1": {
+      "first_seen_at": "2026-12-31T13:56:33.970695+00:00",
+      "last_seen_at": "2026-12-31T13:56:33.970695+00:00",
+      "title": "Senior/Principal Software Engineer \u2013 Endpoint Security, Cross Platform Agent (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-software-engineer-endpoint-security-cross-platform-agent-cortex/47263/105174686864",
+      "location": "Tel Aviv, Israel",
+      "active": true,
       "excluded": true
     }
   }

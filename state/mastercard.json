@@ -179,6 +179,15 @@
       "location": "",
       "active": false,
       "excluded": false
+    },
+    "8e7be4496de0": {
+      "first_seen_at": "2026-12-31T05:08:45.527184+00:00",
+      "last_seen_at": "2026-12-31T05:08:45.527184+00:00",
+      "title": "Digital Marketing Specialist, Advisors & Consulting Services",
+      "url": "https://careers.mastercard.com/us/en/job/R-270981/Digital-Marketing-Specialist-Advisors-Consulting-Services",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }

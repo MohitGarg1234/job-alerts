@@ -24,7 +24,7 @@
       "title": "Developer Associate for SAP HANA Cloud Database \u2014 AI-Based Data Integration",
       "url": "https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "c91a89ab271f": {
@@ -33,7 +33,7 @@
       "title": "SAP Basis Consultant /Digital Customer Engagement Manager(Japanese or Korean)",
       "url": "https://jobs.sap.com/en/jobs/744000169494429/sap-basis-consultant-digital-customer-engagement-manager-japanese-or-korean/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
